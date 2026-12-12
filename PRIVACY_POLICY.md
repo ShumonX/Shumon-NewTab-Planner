@@ -1,4 +1,4 @@
-# Shumon's Sassy Privacy Policy
+# Shumon's Sassy Privacy Policy 🖋️
 
 1. ⛔ No account is needed.
 2. ⛔ No data is collected.
